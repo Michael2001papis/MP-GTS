@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="MP-GTS — בניית אתרים מקצועית בשלושה שלבים פשוטים. בחר סוג, ספר על העסק, וקבל אתר מוכן.">
+  <title>MP-GTS | בניית אתרים מקצועית</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">דלג לתוכן</a>
+
+  <!-- טופס שליחה מרכזי — HTML בלבד (FormSubmit) -->
+  <form id="mp-gts-form" action="https://formsubmit.co/dvnka2@gmail.com" method="POST" enctype="multipart/form-data" class="visually-hidden" aria-hidden="true">
+    <input type="hidden" name="_subject" value="בקשה חדשה לבניית אתר — MP-GTS">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+  </form>
+
+  <!-- פתיחת תצוגה מקדימה — CSS בלבד (checkbox hack) -->
+  <input type="checkbox" id="preview-open" class="visually-hidden preview-toggle">
+
+  <div class="app">
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#" class="logo" aria-label="MP-GTS — דף הבית">
+          <span class="logo-mark" aria-hidden="true">MP</span>
+          <span class="logo-text">
+            <span class="logo-name">MP-GTS</span>
+            <span class="logo-tagline">בניית אתרים מקצועית</span>
+          </span>
+        </a>
+      </div>
+    </header>
+
+    <main id="main" class="page">
+      <section class="welcome-panel" aria-label="קבלת פנים">
+        <div class="welcome-bg" aria-hidden="true">
+          <div class="welcome-orb welcome-orb--1"></div>
+          <div class="welcome-orb welcome-orb--2"></div>
+          <div class="welcome-grid"></div>
+        </div>
+
+        <div class="welcome-content">
+          <p class="welcome-eyebrow">MP-GTS — פתרונות Web מקצועיים</p>
+          <h1 class="welcome-title">
+            האתר שלך,<br>
+            <span class="welcome-title-accent">בנוי נכון</span>
+          </h1>
+
+          <ul class="welcome-features" aria-label="יתרונות">
+            <li><span class="feature-icon" aria-hidden="true">✓</span><span>תהליך פשוט ושקוף</span></li>
+            <li><span class="feature-icon" aria-hidden="true">✓</span><span>עיצוב מקצועי ומותאם</span></li>
+            <li><span class="feature-icon" aria-hidden="true">✓</span><span>מוכן לעסק שלך</span></li>
+          </ul>
+
+          <p class="welcome-trust">מאות עסקים כבר בנו את האתר שלהם כאן.</p>
+        </div>
+      </section>
+
+      <section class="steps-panel" aria-label="תהליך בניית אתר">
+        <div class="steps-glass">
+          <header class="steps-header">
+            <h2 class="steps-heading">התחל לבנות</h2>
+          </header>
+
+          <div class="steps-container">
+            <article class="step step-1">
+              <header class="step-header">
+                <span class="step-number" aria-hidden="true">1</span>
+                <div class="step-header-text">
+                  <h3 class="step-title">בחר סוג אתר</h3>
+                  <p class="step-desc">מה סוג האתר שאתה צריך?</p>
+                </div>
+              </header>
+
+              <fieldset class="site-types">
+                <legend class="visually-hidden">בחירת סוג אתר</legend>
+
+                <div class="site-type-option">
+                  <input type="radio" name="site-type" id="type-website" class="site-type-radio" value="אתר אינטרנט" form="mp-gts-form" required>
+                  <label for="type-website" class="site-type-card">
+                    <span class="card-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+                    </span>
+                    <span class="card-title">אתר אינטרנט</span>
+                    <span class="card-desc">נוכחות מקצועית לעסק</span>
+                  </label>
+                </div>
+
+                <div class="site-type-option">
+                  <input type="radio" name="site-type" id="type-store" class="site-type-radio" value="חנות וירטואלית" form="mp-gts-form">
+                  <label for="type-store" class="site-type-card">
+                    <span class="card-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 8h12l-1 10H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+                    </span>
+                    <span class="card-title">חנות וירטואלית</span>
+                    <span class="card-desc">מכירות אונליין</span>
+                  </label>
+                </div>
+
+                <div class="site-type-option">
+                  <input type="radio" name="site-type" id="type-blog" class="site-type-radio" value="בלוג" form="mp-gts-form">
+                  <label for="type-blog" class="site-type-card">
+                    <span class="card-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 5h14v14H5z"/><path d="M8 9h8M8 13h5"/></svg>
+                    </span>
+                    <span class="card-title">בלוג</span>
+                    <span class="card-desc">תוכן ומיתוג אישי</span>
+                  </label>
+                </div>
+
+                <div class="site-type-option">
+                  <input type="radio" name="site-type" id="type-landing" class="site-type-radio" value="עמוד נחיתה" form="mp-gts-form">
+                  <label for="type-landing" class="site-type-card">
+                    <span class="card-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 16V8l7-3 7 3v8"/><path d="M9 16v-4h6v4"/></svg>
+                    </span>
+                    <span class="card-title">עמוד נחיתה</span>
+                    <span class="card-desc">המרות וקמפיינים</span>
+                  </label>
+                </div>
+              </fieldset>
+            </article>
+
+            <article class="step step-2">
+              <header class="step-header">
+                <span class="step-number" aria-hidden="true">2</span>
+                <div class="step-header-text">
+                  <h3 class="step-title">ספר על האתר שלך</h3>
+                  <p class="step-desc">פרטים שיעזרו לנו לבנות בדיוק מה שצריך</p>
+                </div>
+                <span class="step-lock-label">
+                  <span class="lock-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                  </span>
+                  נעול — בחר קודם סוג אתר
+                </span>
+              </header>
+
+              <div class="step-form">
+                <div class="form-group">
+                  <label for="category">קטגוריה <span class="required" aria-hidden="true">*</span></label>
+                  <input type="text" id="category" name="category" form="mp-gts-form" placeholder="לדוגמה: השכרת רכב, מועדון טניס, סטודיו לעיצוב" autocomplete="off" required minlength="2">
+                </div>
+                <div class="form-group">
+                  <label for="site-name">שם האתר / העסק <span class="required" aria-hidden="true">*</span></label>
+                  <input type="text" id="site-name" name="site-name" form="mp-gts-form" placeholder="לדוגמה: בית הקפה של אור" autocomplete="off" required minlength="2">
+                </div>
+                <div class="form-group form-group--description">
+                  <label for="description">תיאור <span class="required" aria-hidden="true">*</span></label>
+                  <textarea id="description" name="description" form="mp-gts-form" rows="4" placeholder="ספר בקצרה על העסק, השירותים והסגנון שמתאים לך..." required minlength="10"></textarea>
+                </div>
+              </div>
+            </article>
+
+            <article class="step step-3">
+              <header class="step-header">
+                <span class="step-number" aria-hidden="true">3</span>
+                <div class="step-header-text">
+                  <h3 class="step-title">מוכנים לבנייה</h3>
+                  <p class="step-desc">סיימת את כל השלבים — הגיע הזמן לבנות</p>
+                </div>
+                <span class="step-lock-label">
+                  <span class="lock-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                  </span>
+                  נעול — מלא את הפרטים בשלב 2
+                </span>
+              </header>
+
+              <div class="step-ready">
+                <div class="ready-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                </div>
+                <p class="ready-text">כל הפרטים במקום. לחץ על הכפתור וצפה בטיוטה לפי סוג האתר שבחרת.</p>
+                <label for="preview-open" class="btn-build"><span>בנה את האתר שלי</span></label>
+                <p class="ready-note">HTML + CSS בלבד · ללא התחייבות</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <!-- תצוגה מקדימה — CSS בלבד -->
+  <div class="preview-overlay" aria-hidden="true">
+    <div class="preview-modal" role="dialog" aria-labelledby="preview-heading">
+      <label for="preview-open" class="preview-close" aria-label="סגור תצוגה מקדימה">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </label>
+
+      <div class="preview-result">
+        <header class="preview-intro">
+          <span class="preview-badge">טיוטה לפי סוג האתר</span>
+          <h2 id="preview-heading" class="preview-heading">כך האתר שלך יכול להיראות</h2>
+          <p class="preview-subheading">תצוגה מקדימה לפי הבחירה שלך</p>
+        </header>
+
+        <div class="preview-customizer">
+          <div class="customizer-row">
+            <span class="customizer-label">רקע האתר</span>
+            <div class="customizer-toggle" role="group" aria-label="בחירת רקע">
+              <input type="radio" name="רקע_אתר" id="mock-light" class="visually-hidden" value="בהיר" form="mp-gts-form" checked>
+              <label for="mock-light" class="mode-btn"><span class="mode-preview mode-preview--light" aria-hidden="true"></span>בהיר</label>
+              <input type="radio" name="רקע_אתר" id="mock-dark" class="visually-hidden" value="כהה" form="mp-gts-form">
+              <label for="mock-dark" class="mode-btn"><span class="mode-preview mode-preview--dark" aria-hidden="true"></span>כהה</label>
+            </div>
+          </div>
+          <div class="customizer-row">
+            <span class="customizer-label">צבע ראשי</span>
+            <div class="customizer-swatches" role="group" aria-label="בחירת צבע">
+              <input type="radio" name="צבע_ראשי" id="accent-blue" class="visually-hidden" value="כחול" form="mp-gts-form" checked>
+              <label for="accent-blue" class="swatch" style="--swatch:#2563eb" title="כחול"></label>
+              <input type="radio" name="צבע_ראשי" id="accent-green" class="visually-hidden" value="ירוק" form="mp-gts-form">
+              <label for="accent-green" class="swatch" style="--swatch:#059669" title="ירוק"></label>
+              <input type="radio" name="צבע_ראשי" id="accent-purple" class="visually-hidden" value="סגול" form="mp-gts-form">
+              <label for="accent-purple" class="swatch" style="--swatch:#7c3aed" title="סגול"></label>
+              <input type="radio" name="צבע_ראשי" id="accent-orange" class="visually-hidden" value="כתום" form="mp-gts-form">
+              <label for="accent-orange" class="swatch" style="--swatch:#ea580c" title="כתום"></label>
+              <input type="radio" name="צבע_ראשי" id="accent-red" class="visually-hidden" value="אדום" form="mp-gts-form">
+              <label for="accent-red" class="swatch" style="--swatch:#dc2626" title="אדום"></label>
+              <input type="radio" name="צבע_ראשי" id="accent-gold" class="visually-hidden" value="זהב" form="mp-gts-form">
+              <label for="accent-gold" class="swatch" style="--swatch:#d97706" title="זהב"></label>
+            </div>
+          </div>
+          <div class="customizer-row customizer-row--custom-color">
+            <span class="customizer-label">צבע משלך</span>
+            <input type="color" id="accent-picker" name="צבע_מותאם" form="mp-gts-form" value="#2563eb" class="accent-color-picker" aria-label="בחר צבע משלך" title="צבע משלך">
+          </div>
+          <div class="customizer-row landing-variants">
+            <span class="customizer-label">סגנון נחיתה</span>
+            <div class="customizer-toggle" role="group" aria-label="סגנון עמוד נחיתה">
+              <input type="radio" name="סגנון_נחיתה" id="land-v-standard" class="visually-hidden" value="רגיל" form="mp-gts-form" checked>
+              <label for="land-v-standard" class="mode-btn">רגיל</label>
+              <input type="radio" name="סגנון_נחיתה" id="land-v-simple" class="visually-hidden" value="פשוט" form="mp-gts-form">
+              <label for="land-v-simple" class="mode-btn">פשוט</label>
+              <input type="radio" name="סגנון_נחיתה" id="land-v-special" class="visually-hidden" value="מיוחד" form="mp-gts-form">
+              <label for="land-v-special" class="mode-btn">מיוחד</label>
+            </div>
+          </div>
+          <p class="customizer-note">לוח הצבעים מעדכן את הטיוטה · צבע משלך יישלח בטופס</p>
+        </div>
+
+        <div class="browser-frame" id="browser-frame">
+          <div class="browser-bar" aria-hidden="true">
+            <span class="browser-dots"><span></span><span></span><span></span></span>
+            <span class="browser-url">www.haatar-shelcha.co.il</span>
+          </div>
+
+          <!-- אתר אינטרנט — עסקי מקצועי -->
+          <div class="mock-site layout-website preview-layout preview-layout--website">
+            <header class="corp-header">
+              <span class="corp-logo">שם העסק שלך</span>
+              <nav class="corp-nav" aria-hidden="true"><span>ראשי</span><span>שירותים</span><span>אודות</span><span>צור קשר</span></nav>
+              <span class="corp-nav-cta">ייעוץ מקצועי</span>
+            </header>
+            <section class="corp-hero">
+              <div class="corp-hero-main">
+                <span class="corp-eyebrow">התחום שלך</span>
+                <h1 class="corp-title">שם העסק שלך</h1>
+                <p class="corp-desc">תיאור מקצועי של העסק — אמינות, ניסיון ומחויבות ללקוח. כאן יופיע התוכן שהזנת בשלב 2.</p>
+                <div class="corp-actions"><span class="corp-btn corp-btn--primary">צור קשר</span><span class="corp-btn corp-btn--outline">למידע נוסף</span></div>
+              </div>
+              <div class="corp-metrics" aria-hidden="true">
+                <div class="corp-metric"><strong>15+</strong><span>שנות ניסיון</span></div>
+                <div class="corp-metric"><strong>500+</strong><span>לקוחות</span></div>
+                <div class="corp-metric"><strong>98%</strong><span>שביעות רצון</span></div>
+              </div>
+            </section>
+            <section class="corp-band" aria-hidden="true"><span>אמינות</span><span>·</span><span>מקצועיות</span><span>·</span><span>תוצאות</span></section>
+            <section class="corp-services">
+              <h2 class="corp-section-title">תחומי המומחיות</h2>
+              <div class="corp-grid">
+                <article class="corp-card"><span class="corp-card-num">01</span><h3>ייעוץ אסטרטגי</h3><p>תכנון מדויק להשגת יעדים</p></article>
+                <article class="corp-card"><span class="corp-card-num">02</span><h3>ליווי מקצועי</h3><p>יחס אישי לכל לקוח</p></article>
+                <article class="corp-card"><span class="corp-card-num">03</span><h3>ביצוע מוכח</h3><p>תוצאות מדידות</p></article>
+              </div>
+            </section>
+            <footer class="corp-footer"><span>שם העסק שלך</span><span class="corp-footer-tag">אתר אינטרנט</span></footer>
+          </div>
+
+          <!-- חנות — Amazon קליל -->
+          <div class="mock-site layout-store preview-layout preview-layout--store">
+            <div class="store-wrap">
+              <header class="store-header">
+                <span class="store-logo">שם החנות</span>
+                <div class="store-search" aria-hidden="true"><span>חיפוש מוצרים...</span></div>
+                <span class="store-cart" aria-hidden="true">סל · 0</span>
+              </header>
+              <div class="store-categories" aria-hidden="true">
+                <span class="store-cat is-active">הכל</span><span class="store-cat">קטגוריה</span><span class="store-cat">חדש</span><span class="store-cat">מבצעים</span>
+              </div>
+              <section class="store-banner">
+                <span class="store-banner-label">ברוכים הבאים ל</span>
+                <h1 class="store-banner-title">שם החנות שלך</h1>
+                <p class="store-banner-desc">חנות וירטואלית פשוטה ונוחה — מוצרים איכותיים במחירים הוגנים.</p>
+              </section>
+              <section class="store-products">
+                <h2 class="store-section-title">מוצרים פופולריים</h2>
+                <div class="store-grid">
+                  <article class="store-product"><div class="store-product-img" aria-hidden="true"></div><span class="store-product-stars">4.8 ★</span><h3 class="store-product-name">מוצר מוביל</h3><span class="store-product-price">₪89</span><span class="store-product-btn">הוסף לסל</span></article>
+                  <article class="store-product"><div class="store-product-img" aria-hidden="true"></div><span class="store-product-stars">4.9 ★</span><h3 class="store-product-name">בחירת לקוחות</h3><span class="store-product-price">₪129</span><span class="store-product-btn">הוסף לסל</span></article>
+                  <article class="store-product"><div class="store-product-img" aria-hidden="true"></div><span class="store-product-stars">4.7 ★</span><h3 class="store-product-name">חדש במלאי</h3><span class="store-product-price">₪149</span><span class="store-product-btn">הוסף לסל</span></article>
+                  <article class="store-product"><div class="store-product-img" aria-hidden="true"></div><span class="store-product-stars">4.6 ★</span><h3 class="store-product-name">מבצע השבוע</h3><span class="store-product-price">₪99</span><span class="store-product-btn">הוסף לסל</span></article>
+                </div>
+              </section>
+              <footer class="store-footer"><span>שם החנות</span><span>חנות וירטואלית</span></footer>
+            </div>
+          </div>
+
+          <!-- בלוג — רשת חברתית -->
+          <div class="mock-site layout-blog preview-layout preview-layout--blog">
+            <div class="social-app">
+              <header class="social-header">
+                <span class="social-brand">שם הפרויקט</span>
+                <nav class="social-nav" aria-hidden="true"><span>פיד</span><span>גילוי</span><span>הודעות</span></nav>
+                <span class="social-avatar" aria-hidden="true"></span>
+              </header>
+              <div class="social-stories" aria-hidden="true">
+                <span class="social-story"><i aria-hidden="true"></i>הפרויקט</span>
+                <span class="social-story"><i aria-hidden="true"></i>עדכון</span>
+                <span class="social-story"><i aria-hidden="true"></i>מוצר</span>
+              </div>
+              <div class="social-layout">
+                <aside class="social-profile">
+                  <div class="social-profile-avatar" aria-hidden="true"></div>
+                  <h2 class="social-profile-name">שם הפרויקט</h2>
+                  <span class="social-profile-cat">קטגוריה</span>
+                  <p class="social-profile-bio">קהילה לקידום המוצר או הפרויקט שלך — תוכן, עדכונים ואינטראקציה.</p>
+                  <div class="social-profile-stats" aria-hidden="true"><div><strong>1.2K</strong><span>עוקבים</span></div><div><strong>48</strong><span>פוסטים</span></div></div>
+                  <span class="social-follow-btn">עקבו אחרי הפרויקט</span>
+                </aside>
+                <main class="social-feed">
+                  <article class="social-post">
+                    <div class="social-post-head"><span class="social-post-avatar" aria-hidden="true"></span><div><strong>שם הפרויקט</strong><span>לפני 2 שעות</span></div></div>
+                    <div class="social-post-media" aria-hidden="true"></div>
+                    <h3 class="social-post-title">עדכון חדש מהפרויקט</h3>
+                    <p class="social-post-text">שתפו את הקהילה שלכם בתוכן שמקדם את המוצר.</p>
+                    <div class="social-post-actions" aria-hidden="true"><span>♥ 124</span><span>💬 18</span><span>↗ שתף</span></div>
+                  </article>
+                  <article class="social-post">
+                    <div class="social-post-head"><span class="social-post-avatar" aria-hidden="true"></span><div><strong>שם הפרויקט</strong><span>אתמול</span></div></div>
+                    <div class="social-post-media" aria-hidden="true"></div>
+                    <h3 class="social-post-title">גלו מה חדש</h3>
+                    <p class="social-post-text">פוסט נוסף לקידום ומיתוג.</p>
+                    <div class="social-post-actions" aria-hidden="true"><span>♥ 89</span><span>💬 12</span><span>↗ שתף</span></div>
+                  </article>
+                </main>
+                <aside class="social-trending" aria-hidden="true"><h3>טרנדים</h3><ul><li>#פרויקט</li><li>#קידום</li><li>#מוצר</li></ul></aside>
+              </div>
+            </div>
+          </div>
+
+          <!-- עמוד נחיתה — 3 סגנונות -->
+          <div class="mock-site layout-landing preview-layout preview-layout--landing">
+            <div class="land land--standard landing-variant">
+              <section class="land-std-hero">
+                <span class="land-tag">התחום שלך</span>
+                <h1 class="land-std-title">שם העסק / הקמפיין</h1>
+                <p class="land-std-desc">תיאור קצר וממוקד — עמוד נחיתה רגיל עם המרה גבוהה.</p>
+                <span class="land-std-cta">הירשמו עכשיו</span>
+              </section>
+              <section class="land-std-benefits" aria-hidden="true">
+                <article><strong>01</strong><span>ערך ברור</span></article>
+                <article><strong>02</strong><span>אמון</span></article>
+                <article><strong>03</strong><span>המרה</span></article>
+              </section>
+              <section class="land-std-bottom"><span class="land-std-bottom-cta">התחילו עכשיו</span></section>
+            </div>
+            <div class="land land--simple landing-variant">
+              <section class="land-simple-hero">
+                <span class="land-tag">פשוט ונקי</span>
+                <h1 class="land-simple-title">שם העסק</h1>
+                <p class="land-simple-desc">עמוד נחיתה מינימלי — כותרת, תיאור וכפתור. בלי הסחות.</p>
+                <span class="land-simple-cta">צור קשר</span>
+                <ul class="land-simple-list" aria-hidden="true"><li>✓ פשוט</li><li>✓ ברור</li><li>✓ ממוקד</li></ul>
+              </section>
+            </div>
+            <div class="land land--special landing-variant">
+              <section class="land-sp-hero">
+                <span class="land-sp-badge">הזדמנות מיוחדת</span>
+                <span class="land-tag">פרימיום</span>
+                <h1 class="land-sp-title">שם העסק / הקמפיין</h1>
+                <p class="land-sp-desc">עמוד נחיתה בולט ומיוחד — לקמפיינים שדורשים נוכחות חזקה.</p>
+                <div class="land-sp-actions"><span class="land-sp-cta">הירשמו עכשיו</span><span class="land-sp-cta-alt">למידע</span></div>
+                <div class="land-sp-urgency" aria-hidden="true"><span>מקומות מוגבלים</span></div>
+              </section>
+              <section class="land-sp-features" aria-hidden="true">
+                <div class="land-sp-feature"><span>★</span><div><strong>ייחודי</strong><span>עיצוב בולט</span></div></div>
+                <div class="land-sp-feature"><span>⚡</span><div><strong>מהיר</strong><span>תוצאות</span></div></div>
+                <div class="land-sp-feature"><span>◆</span><div><strong>פרימיום</strong><span>חוויה</span></div></div>
+              </section>
+            </div>
+          </div>
+        </div>
+
+        <div class="preview-send">
+          <header class="preview-send-header">
+            <strong>רוצים את זה מול העיניים?</strong>
+            <span>מלאו פרטים — כל הבחירות שלכם יישלחו אלינו</span>
+          </header>
+
+          <div class="preview-send-form">
+            <div class="send-form-grid">
+              <div class="form-group">
+                <label for="client-name">שם מלא <span class="required" aria-hidden="true">*</span></label>
+                <input type="text" id="client-name" name="שם" form="mp-gts-form" placeholder="השם שלך" required autocomplete="name">
+              </div>
+              <div class="form-group">
+                <label for="client-phone">מספר טלפון <span class="required" aria-hidden="true">*</span></label>
+                <input type="tel" id="client-phone" name="טלפון" form="mp-gts-form" placeholder="050-000-0000" required autocomplete="tel">
+              </div>
+              <div class="form-group">
+                <label for="client-budget">תקציב <span class="required" aria-hidden="true">*</span></label>
+                <input type="text" id="client-budget" name="תקציב" form="mp-gts-form" placeholder="לדוגמה: 5,000 ₪" required>
+              </div>
+              <div class="form-group">
+                <label for="client-company">שם חברה / מוצר <span class="optional">(לא חובה)</span></label>
+                <input type="text" id="client-company" name="חברה_או_מוצר" form="mp-gts-form" placeholder="אופציונלי" autocomplete="organization">
+              </div>
+              <div class="form-group form-group--full">
+                <label for="screenshot">צילום מסך של הטיוטה <span class="optional">(לא חובה)</span></label>
+                <input type="file" id="screenshot" name="attachment" form="mp-gts-form" accept="image/png,image/jpeg,image/webp" class="file-input">
+                <p class="send-tip">רוצים לצרף את הטיוטה? צלמו את המסך למעלה (Win+Shift+S) והעלו כאן</p>
+              </div>
+            </div>
+
+            <button type="submit" form="mp-gts-form" class="btn-send-preview">שלחו טיוטה + פרטים למייל</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
